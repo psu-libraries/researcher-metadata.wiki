@@ -19,4 +19,6 @@
 
     * Or they submit a waiver
 
+4. We also go fetch Open Access URLs from Open Access Button, but currently do not download those articles to ScholarSphere.
+
 
