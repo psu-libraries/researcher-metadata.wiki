@@ -1,6 +1,8 @@
 Providing a list of frequently asked questions for the Metadata Database  
 **How frequently is data refreshed**  
-  
+**Are duplicate publications sent emails for open access?
+**What is the difference between authors and contributors
+
 
 **What is the process for merging and tracking duplicate publications?**  
 11/8/2109  
