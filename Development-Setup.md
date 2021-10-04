@@ -47,3 +47,7 @@ Run the tests
     bundle exec rake db:create db:migrate
     bundle exec rspec
 
+### Local Development
+
+TBA: Need more info about OAuth configuration
+
