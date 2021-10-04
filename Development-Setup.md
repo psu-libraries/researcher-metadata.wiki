@@ -8,7 +8,7 @@ RMD is a Ruby on Rails application, so the usual suspects here are:
 
 ### Homebrew
 
-You _may_ need this to install things like PostGRES, or other specialized executables, and development libraries for related gems need by the application.
+You will need this to install things like PostGRES, phantomjs, and any other specialized executables, and development libraries for related gems need by the application.
 
 To install, go to: https://brew.sh/
 
@@ -36,6 +36,12 @@ Unless you're going to be testing the actual integration of each of these servic
     cp config/pure.yml.example config/pure.yml
 
 ### Running Tests
+
+Install phantomjs
+
+    brew install phantomjs
+
+Run the tests
 
     bundle install
     bundle exec rake db:create db:migrate
