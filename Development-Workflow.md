@@ -9,7 +9,7 @@ We use Github projects to manage our development workflow. The board has the fol
 * Blocked (optional) - the ticket is blocked by another ticket or needs further work
 * In Progress - the assigned developer is actively working on the ticket in the current sprint
 * Closed - all ticket's associated PRs have been merged (this should be handled via automation)
-* Review - the ticket is deployed to staging and is ready for review by a product owner or demo during a retro
+* Review - the ticket is deployed to qa and is ready for review by a product owner or demo during a retro
 * Complete - the ticket's associated commits are in production and deployed
 
 Once a ticket is in "Complete" it can be archived. At that point, it's removed from the board, but the issue is still in Github. The ticket can be re-added to project if needed, and it would go back to the "Backlog" column.
@@ -54,3 +54,7 @@ Lengthy reviews processes and corrections for typos and/or linter errors can cre
 #### Force Pushing
 
 Instead of pushing a new commit each time, the dev can elect to squash changes into the existing commit and force push those up to the repo. This is handy if you want to retain multiple organized commits but need to fix spelling or linter errors.
+
+## Deployments
+
+Once your PR has been merged to main, deploy it to stage.   At the end of every sprint we will demo all of what has been deployed to stage at retro.  If all is good, the technical lead will deploy to production the following Monday.  Whenever someone is deploying to production (whether it's after a sprint, hotfix, etc.) a tag should be created for this release.  
