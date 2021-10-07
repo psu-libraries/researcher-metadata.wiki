@@ -2,9 +2,12 @@ When you're ready to deploy a branch or commit, run use Capistrano.
 
 ## Check Connection
 
-Ensure that you can ssh into the server with our deploy user
+Capistrano is basically just a big wrapper around ssh. Running a cap script is effectively the same as executing a list of ssh commands from your machine to a server. So we need to ensure that you can ssh into the server with our deploy user:
 
     ssh -p 1855 -l deploy rmdweb1qa.vmhost.psu.edu
+    exit
+
+Once you've verified that ssh is successful, exit out of the session and return to the root of the rmd repo.
 
 ## Package Gems
 
@@ -16,7 +19,7 @@ Commit any added gems to the repo.
 
 ## Deploy
 
-Run the relevant cap command and enter the name of the tag, commit, or branch you wish to deploy.
+Choose which server environment:
 
 ### QA
 
@@ -29,6 +32,8 @@ Run the relevant cap command and enter the name of the tag, commit, or branch yo
 ### Production
 
     bundle exec cap production deploy
+
+After entering the command, it will prompt you for which tag/commit/branch you want to deploy. The relevant tag, commit, or branch is pulled down from git by the server, so make sure that the repo is up-to-date with whatever changes you made that you want deployed.
 
 ## Updating Gem Cache
 
