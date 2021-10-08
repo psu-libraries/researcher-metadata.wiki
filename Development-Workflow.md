@@ -58,3 +58,5 @@ Instead of pushing a new commit each time, the dev can elect to squash changes i
 ## Deployments
 
 Once your PR has been merged to main, deploy it to stage.   At the end of every sprint we will demo all of what has been deployed to stage at retro.  If all is good, the technical lead will deploy to production the following Monday.  Whenever someone is deploying to production (whether it's after a sprint, hotfix, etc.) a tag should be created for this release.  
+
+Check out deployment procedures here: https://github.com/psu-stewardship/researcher-metadata/wiki/Deployment-Procedures
