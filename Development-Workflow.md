@@ -57,6 +57,8 @@ Instead of pushing a new commit each time, the dev can elect to squash changes i
 
 ## Deployments
 
-Once your PR has been merged to main, deploy it to stage.   At the end of every sprint we will demo all of what has been deployed to stage at retro.  If all is good, the technical lead will deploy to production the following Monday.  Whenever someone is deploying to production (whether it's after a sprint, hotfix, etc.) a tag should be created for this release.  
+Once your PR has been merged to main, deploy it to stage.   If nobody is using QA, deploy to QA as well.  At the end of every sprint we will demo all of what has been deployed to stage at retro.  If all is good, the technical lead will deploy to production the following Monday.  Whenever someone is deploying to production (whether it's after a sprint, hotfix, etc.) a tag should be created for this release.  
 
 Check out deployment procedures here: https://github.com/psu-stewardship/researcher-metadata/wiki/Deployment-Procedures
+
+If you would like to reserve QA for testing or to have a product owner test something, place your ticket in the "Review" column in the kanban board.  This will indicate to the rest of the team that QA is being used and for others not to deploy to QA.
