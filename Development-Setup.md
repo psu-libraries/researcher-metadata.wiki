@@ -37,10 +37,6 @@ Unless you're going to be testing the actual integration of each of these servic
 
 ### Running Tests
 
-Install phantomjs
-
-    brew install phantomjs
-
 Run the tests
 
     bundle install
