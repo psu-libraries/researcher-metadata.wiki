@@ -3,6 +3,7 @@ RMD is a Ruby on Rails application, so the usual suspects here are:
 * Ruby
 * Gem (via Bundler)
 * PostGRES
+* NodeJS
 
 ## Dependencies
 
@@ -22,6 +23,15 @@ There are a number of different version managers you can use:
 * [asdf](https://asdf-vm.com/)
 * [rvm](https://rvm.io/rvm/install)
 * [chruby](https://github.com/postmodern/chruby)
+
+### NodeJS
+
+Install the version specified in [.node-version](https://github.com/researcher-metadata/blob/main/.node-version)
+
+Options include:
+
+* [asdf](https://asdf-vm.com/)
+* brew
 
 ## Setup
 
@@ -64,6 +74,9 @@ Your local application should now be configured to authenticate with OAuth, but 
 
     User.create(first_name: [First], last_name: [Last], is_admin: true, penn_state_identifier: [Access ID], webaccess_id: '[Access ID])
 
-Restart the Rails application.
+Start up the application
+
+    yarn install
+    bundle exec rails s
     
 
