@@ -16,7 +16,9 @@ Once a ticket is in "Complete" it can be archived. At that point, it's removed f
 
 ## Branching
 
-During development cycles, branches should branch off of the `dev` branch.  PRs should point to the `dev` branch to be merged.  At the end of a sprint or during a release, `dev` should be merged into `main`.  `main` should then be deployed to production.  Hotfixes should be branched off of `main` so they can be merged into `main` and released once their PRs are completed.  `dev` needs to be kept up to date with any changes that are applied to `main`.
+During development cycles, branches should branch off of the `dev` branch.  PRs should point to the `dev` branch to be merged.  At the end of a sprint or during a release, `dev` should be merged into `main`.  `main` should then be deployed to production.  
+
+Hotfixes should be branched off of `main` so they can be merged into `main` and released once their PRs are completed.  Remember to keep `dev` up to date with any changes that are applied to `main`.
 
 ## Issues
 
