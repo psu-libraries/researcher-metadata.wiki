@@ -14,6 +14,10 @@ We use Github projects to manage our development workflow. The board has the fol
 
 Once a ticket is in "Complete" it can be archived. At that point, it's removed from the board, but the issue is still in Github. The ticket can be re-added to project if needed, and it would go back to the "Backlog" column.
 
+## Branching
+
+During development cycles, branches should branch off of the `dev` branch.  PRs should point to the `dev` branch to be merged.  At the end of a sprint or during a release, `dev` should be merged into `main`.  `main` should then be deployed to production.  Hotfixes should be branched off of `main` so they can be merged into `main` and released once their PRs are completed.  `dev` needs to be kept up to date with any changes that are applied to `main`.
+
 ## Issues
 
 As issues get added to the repository, they can be added to the project kanban board. Every ticket doesn't _have_ to be in the project, only the ones that we know we'll want to work on. Milestones are used independently of the project board as a means of grouping larger features.
