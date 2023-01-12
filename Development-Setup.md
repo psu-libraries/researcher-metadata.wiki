@@ -37,13 +37,9 @@ Options include:
 
 ### Configuration Files
 
-Unless you're going to be testing the actual integration of each of these services, the contents of these files isn't important for getting our tests to pass:
+Copy default settings into your local overrides
 
-    cp config/scholarsphere-client.yml.sample config/scholarsphere-client.yml
-    cp config/activity_insight.yml.example config/activity_insight.yml
-    cp config/azure_ad_oauth.yml.example config/azure_ad_oauth.yml
-    cp config/orcid.yml.example config/orcid.yml
-    cp config/pure.yml.example config/pure.yml
+    cp config/settings.yml config/settings.local.yml
 
 ### Running Tests
 
@@ -59,9 +55,9 @@ Using vault, obtain the current client id and secret keys. If you have vault con
 
     vault kv get secret/app/rmd/local
 
-You can also visit https://vault.dsrd.libraries.psu.edu
+You can also visit https://vault.dsrd.libraries.psu.edu:8200
 
-Note the values for `client_id` and `client_secret` and update your `azure_ad_oauth.yml` file
+Note the values for `client_id` and `client_secret` and update your `settings.local.yml` file
 
     development:                                                                                                               
       client_secret: [client_secret]                                                                    
