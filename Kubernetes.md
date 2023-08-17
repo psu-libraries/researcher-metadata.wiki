@@ -1,3 +1,18 @@
+# Infrastructure
+
+## Rails Application
+The rails application is deployed as a `Deployment` in kubernetes (https://github.com/psu-libraries/researcher-metadata-config/blob/main/charts/researcher-metadata/templates/deployment.yaml)
+## Delayed Job
+Delayed Job is a kubernetes `Deployment` ( https://github.com/psu-libraries/researcher-metadata-config/blob/main/charts/researcher-metadata/templates/delayed_job.yaml)
+## Rake Tasks
+Rake tasks are configured in helm in the `cronWorkflows` property, and driven by Argo Workflows
+* Non-Prod https://argo.dev.k8s.libraries.psu.edu/cron-workflows/researcher-metadata-qa
+* Prod https://argo.k8s.libraries.psu.edu/cron-workflows/researcher-metadata
+## Postgres
+Postgres is hosted on VMs (postgres1qa, postgres1prod). Databases and roles are created via helm/crossplane (https://github.com/psu-libraries/researcher-metadata-config/tree/main/charts/researcher-metadata/templates/externalPostgres)
+
+# Helm 
+
 # Cron Jobs
 Cronjob docs will go here
 
