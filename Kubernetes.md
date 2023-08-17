@@ -12,6 +12,7 @@ Rake tasks are configured in helm in the `cronWorkflows` property, and driven by
 Postgres is hosted on VMs (postgres1qa, postgres1prod). Databases and roles are created via helm/crossplane (https://github.com/psu-libraries/researcher-metadata-config/tree/main/charts/researcher-metadata/templates/externalPostgres)
 
 # Helm 
+Kubernetes manifests are generated via helm. The helm chart is stored in the researcher-metadata-config repo (https://github.com/psu-libraries/researcher-metadata-config/tree/main/charts/researcher-metadata)
 
 # Cron Jobs
 Cronjob docs will go here
