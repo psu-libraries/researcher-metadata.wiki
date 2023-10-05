@@ -3,7 +3,7 @@
 * Assuming the citation exists in the Metadata DB, then update the Metadata DB with the ScholarSphere URL
     * If the article doesn't exist in the Metadata DB, either wait for a data refresh or [add record](https://metadata.libraries.psu.edu/admin/publication/new)
 
-2. Researcher Uploads Article to Digital Measures
+2. Researcher Uploads Article to Activity Insight
 * Article is uploaded to Digital Measures in faculty workflow for annual review/p&t
 * LST will run a report periodically to get a listing of Open Access documents (need links to documents and metadata)
 * RePub responsible for taking a listing of documents and metadata and uploading those to ScholarSphere
