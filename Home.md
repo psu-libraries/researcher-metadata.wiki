@@ -1,1 +1,1 @@
-Welcome to the psu-research-metadata wiki!
+The Researcher Metadata Database (RMD) provides centralized, consistent access to up-to-date metadata for Penn State research and supports researchers in depositing publications in ScholarSphere under [Penn State's open access policy](https://openaccess.psu.edu/).
