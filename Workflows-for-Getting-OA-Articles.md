@@ -1,4 +1,5 @@
 1. Researcher Deposits Article Directly Into ScholarSphere
+* RMD imports data from ScholarSphere regularly. If RMD has a record for a publication that has been deposited in ScholarSphere, a link to the ScholarSphere deposit is added to the RMD record.
 * This requires someone to look at articles that have been deposited on a periodic basis
 * Assuming the citation exists in the Metadata DB, then update the Metadata DB with the ScholarSphere URL
     * If the article doesn't exist in the Metadata DB, either wait for a data refresh or [add record](https://metadata.libraries.psu.edu/admin/publication/new)
