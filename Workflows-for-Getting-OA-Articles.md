@@ -1,25 +1,21 @@
 1. Researcher Deposits Article Directly Into ScholarSphere
 * RMD imports data from ScholarSphere regularly. If RMD has a record for a publication that has been deposited in ScholarSphere, a link to the ScholarSphere deposit is added to the RMD record.
-* This requires someone to look at articles that have been deposited on a periodic basis
-* Assuming the citation exists in RMD, then update RMD with the ScholarSphere URL
-    * If the article doesn't exist in RMD, either wait for a data refresh or [add record](https://metadata.libraries.psu.edu/admin/publication/new)
+* This importer looks up publications based on DOI only. If the publication does not have a DOI, or if the DOI is missing from either the RMD record or the ScholarSphere deposit, the match will not happen automatically. 
+* If there is no automatic match, an RMD user or admin can submit the ScholarSphere link as an open access link.
 
 2. Researcher Uploads Article to Activity Insight
 * Article is uploaded to Activity Insight, located on the Publication's screen.
-* LST will run a report periodically to get a listing of Open Access documents (need links to documents and metadata)
-* RePub responsible for taking a listing of documents and metadata and uploading those to ScholarSphere
-* Once they have been uploaded to ScholarSphere, assuming there is a record for the citation in RMD, we then update the Open Access URL for the citation record in RMD with the ScholarSphere URL 
-    * If there is no record of the article in RMD,  [add record](https://metadata.libraries.psu.edu/admin/publication/new)
+* RMD imports the article file, which enters the AI OA Workflow for review. Some steps in the review are automatic; others require manual work by an RMD admin.
+* At the end of review, an RMD admin sends the file and metadata to ScholarSphere for deposit.
+* Once the file has been deposited in ScholarSphere, there is a "ScholarSphere work deposit" record and an OA URL to the deposit associated with the Publication in RMD.
 
-3. Researcher Is Emailed to deposit Article via RMD
-* Periodic email is sent to researcher to provide a list of articles that need to be deposited with link to RMD
-* Researcher views list of articles in RMD and either
-    * Submits an Article to ScholarSphere and RMD will mark that this article was uploaded
-    * Someone will need to view uploaded articles to ScholarSphere to get the Open Access URL by running periodic reports 
-    * Update the Metadata Database with the ScholarSphere URL for the Open Access URL in that citation
+3. Researcher Receives Open Access Reminder Email from RMD
+* Periodic email is sent to researcher to provide a list of articles that are not openly available.
+* Researcher follows link in email to view list of articles in RMD. For each article, Researcher can:
+    * Deposit a copy of the article in ScholarSphere using RMD's deposit workflow (note that this workflow fills in as much metadata as possible automatically),
+    * Submit an Update the Metadata Database with the ScholarSphere URL for the Open Access URL in that citation, or
+    * Get a waiver
 
-    * Or they submit a waiver
-
-4. We also go fetch Open Access URLs from Open Access Button, but currently do not download those articles to ScholarSphere.
+4. We also go fetch Open Access URLs from Open Access Button and Unpaywall, but currently do not download those articles to ScholarSphere.
 
 
