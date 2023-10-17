@@ -5,20 +5,17 @@ This is a **proposal**.
 We use Github projects to manage our development workflow. The board has the following columns, order from left to right:
 
 * Backlog - where tickets initially go
-* Current/Next Sprint - either 1 or 2 columns, 1 for the current sprint, and if desired, a second for the next one
-* Blocked (optional) - the ticket is blocked by another ticket or needs further work
+* Next Sprint - Issues queued up to be worked on in the next sprint
+* Current Sprint - Issues to work on this sprint
 * In Progress - the assigned developer is actively working on the ticket in the current sprint
-* Closed - all ticket's associated PRs have been merged (this should be handled via automation)
-* Review - the ticket is deployed to qa and is ready for review by a product owner or demo during a retro
+* Closed - all ticket's associated PRs have been merged to `main`.  These have been deployed to QA and are ready for review
 * Complete - the ticket's associated commits are in production and deployed
 
 Once a ticket is in "Complete" it can be archived. At that point, it's removed from the board, but the issue is still in Github. The ticket can be re-added to project if needed, and it would go back to the "Backlog" column.
 
-## Branching
+## Branching  
 
-During development cycles, branches should branch off of the `dev` branch and PRs should point to the `dev` branch to be merged.  At the end of a sprint or during a release, `dev` can be merged into `main`.  `main` will then be deployed to production.  
-
-Hotfixes should be branched off of `main` so they can be merged into `main` and released once their PRs are completed.  Remember to keep `dev` up-to-date with any changes applied to `main`.
+Hotfixes should be branched off of `main` so they can be merged into `main` and released once their PRs are completed.
 
 ## Issues
 
@@ -62,9 +59,5 @@ Lengthy reviews processes and corrections for typos and/or linter errors can cre
 Instead of pushing a new commit each time, the dev can elect to squash changes into the existing commit and force push those up to the repo. This is handy if you want to retain multiple organized commits but need to fix spelling or linter errors.
 
 ## Deployments
-
-Once your PR has been merged to main, deploy it to stage.   If nobody is using QA, deploy to QA as well.  At the end of every sprint we will demo all of what has been deployed to stage at retro.  If all is good, the technical lead will deploy to production the following Monday.  Whenever someone is deploying to production (whether it's after a sprint, hotfix, etc.) a tag should be created for this release.  
-
+ 
 Check out deployment procedures here: https://github.com/psu-stewardship/researcher-metadata/wiki/Deployment-Procedures
-
-If you would like to reserve QA for testing or to have a product owner test something, place your ticket in the "Review" column in the kanban board.  This will indicate to the rest of the team that QA is being used and for others not to deploy to QA.
