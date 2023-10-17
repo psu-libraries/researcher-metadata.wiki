@@ -60,4 +60,4 @@ Instead of pushing a new commit each time, the dev can elect to squash changes i
 
 ## Deployments
  
-Check out deployment procedures here: https://github.com/psu-stewardship/researcher-metadata/wiki/Deployment-Procedures
+Check out deployment procedures here: https://github.com/psu-libraries/researcher-metadata/wiki/For-Developers:-Deployment-Procedures
