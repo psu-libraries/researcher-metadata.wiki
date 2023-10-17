@@ -1,39 +1,18 @@
-When you're ready to deploy a branch or commit, run use Capistrano.
+## Deployment
 
-## Check Connection
+RMD uses our automated ArgoCD/Rancher deployment strategy.  The steps are pretty simple:
 
-Capistrano is basically just a big wrapper around ssh. Running a cap script is effectively the same as executing a list of ssh commands from your machine to a server. So we need to ensure that you can ssh into the server with our deploy user:
+### Previews
 
-    ssh -p 1855 -l deploy rmdweb1qa.vmhost.psu.edu
-    exit
-
-Once you've verified that ssh is successful, exit out of the session and return to the root of the rmd repo.
-
-## Package Gems
-
-All required gems are stored in `vendor/cache`. To ensure the cache is up-to-date, run:
-
-    bundle package
-
-Commit any added gems to the repo.
-
-## Deploy
-
-Choose which server environment:
+Name your development branch anything starting with `preview/` to deploy an instance of that code to its own preview.  Remember to keep the names short (prefer `preview/rmd-fix` to `preview/researcher-metadata-fix`).  Anything pushed to that branch that passes CI checks will be deployed to the preview.  Check ArgoCD for details and status of the deployment.  You may need to add callback urls in Azure to access parts of the application that require login.  Check out: https://github.com/psu-libraries/researcher-metadata/wiki/For-Developers:-Kubernetes#restore-production-database for restoring the database.
 
 ### QA
 
-    bundle exec cap qa deploy
-
-### Staging
-
-    bundle exec cap staging deploy
+Anything merged into the `main` branch will kickoff a deployment to QA.
 
 ### Production
 
-    bundle exec cap production deploy
-
-After entering the command, it will prompt you for which tag/commit/branch you want to deploy. The relevant tag, commit, or branch is pulled down from git by the server, so make sure that the repo is up-to-date with whatever changes you made that you want deployed.
+First, cut a release for `researcher-metadata` in GitHub.  This will kickoff some CD scripts that will create a pull request over in the `researcher-metadata-config` repository.  Merge that pull request to kickoff the deployment to production.  Check ArgoCD for details and status of the deployment.
 
 ## Updating Gem Cache
 
