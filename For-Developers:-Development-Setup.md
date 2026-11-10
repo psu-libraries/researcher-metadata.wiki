@@ -66,7 +66,7 @@ Note the values for `client_id` and `client_secret` and update your `settings.lo
       oauth_token_url: /7cf48d45-3ddb-4389-a9c1-c115526eb52e/oauth2/v2.0/token                                              
       oauth_authorize_url: /7cf48d45-3ddb-4389-a9c1-c115526eb52e/oauth2/v2.0/authorize 
 
-Your local application should now be configured to authenticate with OAuth, but you will need to create an account for yourself within RMD.
+Your local application should now be configured to authenticate with OAuth, but you will need to create an account for yourself within RMD for Admin privileges.
 
     User.create(first_name: [First], last_name: [Last], is_admin: true, penn_state_identifier: [Access ID], webaccess_id: '[Access ID])
 
