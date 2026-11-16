@@ -5,7 +5,7 @@ Providing a list of frequently asked questions for the Metadata Database
 
 
 **What is the process for merging and tracking duplicate publications?**  
-11/8/2109  
+11/8/2019  
 Whenever we import a new publication, we create a record in two different tables in the database. We create a record for the publication itself which contains the publication's metadata, and we create a record of the import which contains information about the source of the import (the name of the source, and the unique identifier for the publication within that source). The record of the import has a foreign key to the record of the publication.  
   
 Then, whenever we run a publication import, for each publication in the input data, the first thing that we do is look for an import record that has the same source name and unique identifier. If one exists, then we know that we already imported the publication from this source, and we may or may not update the existing publication record depending on its import source and whether or not the record has been updated by an administrator. If no import record exists, we create a new record as described above.   
